@@ -1,51 +1,51 @@
-#print('Hello')
+# print('Hello')
 
 #Lists
 cities = ['New York', 'Prague', 'Vienna', 'Oxford']
-#print(cities[0])
-#print(cities[-1])
+# print(cities[0])
+# print(cities[-1])
 
 developer_name = 'Jessica'
-#print(list(developer_name))
-#print(len(cities))
+# print(list(developer_name))
+# print(len(cities))
 
 programming_languages = ['Jave', 'Python', 'Rust', 'C++', 'C#']
 programming_languages[2] = 'JavaScript'
-#print(programming_languages)
+# print(programming_languages)
 del programming_languages[4]
-#print(programming_languages)
-#print('C++' in programming_languages)
+# print(programming_languages)
+# print('C++' in programming_languages)
 
 developers = ['Rohim', 'Kolim', 'Jodu', [28, 'Kodu']]
-#print(developers[3][1])
+# print(developers[3][1])
 
 unpack_list = ['Pepe', 29, 'Developer', '$20000', 'month']
 name, age, designation, *salary = unpack_list
-#print(name, age, designation, salary)
+# print(name, age, designation, salary)
 
 number_slice = [1, 2, 3, 4, 5, 6, 7, 8]
-#print(number_slice[1:9:2])
+# print(number_slice[1:9:2])
 
 numbers = [1, 2, 3, 4]
 numbers.append(5)
-#print(numbers)
+# print(numbers)
 
 apend_list = [6, 7]
 numbers.append(apend_list)
-#print(numbers)
+# print(numbers)
 
 extend_list = ['one', 'two', 'three']
 numbers.extend(extend_list)
-#print(numbers)
+# print(numbers)
 numbers.insert(6, 8)
-#print(numbers)
+# print(numbers)
 
 numbers.remove(5)
 numbers.pop(4)
 numbers.pop()
-#print(numbers)
-#numbers.clear()
-#print(numbers)
+# print(numbers)
+# numbers.clear()
+# print(numbers)
 
 sort_list = [55, 94, 67, 1, 3]
 sort_list.sort()
@@ -53,20 +53,20 @@ sort_list_2 = [5, 94, 67, 1, 3, 22]
 
 sorted_list = sorted(sort_list_2)
 sorted_list.reverse()
-#print(sort_list)
-#print(sorted_list)
-#print(numbers.index('one'))
+# print(sort_list)
+# print(sorted_list)
+# print(numbers.index('one'))
 
 
 #Tuples
 my_tuple = ('Alice', 24, 'Rust Developer')
 single_tuple = 5,
 empty_tuple = ()
-#print(my_tuple[2])
+# print(my_tuple[2])
 
 tuple_constructor = 'Henry'
-#print(tuple(tuple_constructor))
-#print('Alice' in my_tuple)
+# print(tuple(tuple_constructor))
+# print('Alice' in my_tuple)
 
 unpack_tuple = 'Solim', 35, 'Mistri' #() is optional
 t_name, t_age, t_jab = unpack_tuple
@@ -76,83 +76,83 @@ def get_tuple():
     first = 10
     second = 20
     return first, second
-#print(get_tuple())
+# print(get_tuple())
 
 slice_tuple = ('cake', 'pie', 'cookies', 'ice cream')
-#print(slice_tuple[1:3])
-#print((1, 5) < (2, 1))
-#print((2, 5) > (1, 9))
-#print((2, 5) == (2, 5))
-#print((2, 5) > (2, 5, 9))
+# print(slice_tuple[1:3])
+# print((1, 5) < (2, 1))
+# print((2, 5) > (1, 9))
+# print((2, 5) == (2, 5))
+# print((2, 5) > (2, 5, 9))
 
 tuple_pl = ('Rust', 'Java', 'Python', 'C++', 'Rust')
-#print(tuple_pl.count('Rust')) #if not found, will return 0
-#print(tuple_pl.index('Java')) # can give start and stop .index('Java', 1, 4)
+# print(tuple_pl.count('Rust')) #if not found, will return 0
+# print(tuple_pl.index('Java')) # can give start and stop .index('Java', 1, 4)
 
 tuple_numbers = (13, 2, 78, 3, 45, 67, 18, 7)
-#print(sorted(tuple_numbers))
-#print(sorted(tuple_pl, key=len))
-#print(sorted(tuple_pl, reverse=True))
+# print(sorted(tuple_numbers))
+# print(sorted(tuple_pl, key=len))
+# print(sorted(tuple_pl, reverse=True))
 
 
 #Loops
 category_list = ['fruit', 'vegetable']
 food_list = ['apple', 'banana', 'potato', 'sky']
 
-#for t in 'test':
-#    print(t)
-#for c in category_list:
-#    for f in food_list:
-#        print(c, f)
+# for t in 'test':
+#     print(t)
+# for c in category_list:
+#     for f in food_list:
+#         print(c, f)
 
 guess = 0
 secret_number = 3
-#while guess != secret_number:
-#    guess = int(input('Enter a guess from 0-5: '))
-#    if guess != secret_number:
-#        print('Wrong, Try again!')
-#print('You guessed right!!')
+# while guess != secret_number:
+#     guess = int(input('Enter a guess from 0-5: '))
+#     if guess != secret_number:
+#         print('Wrong, Try again!')
+# print('You guessed right!!')
 
 for food in food_list:
     if food == 'banana':
         #break
         continue
-    #print(food)
+    # print(food)
 
 for i in food_list:
     for letter in i:
         if letter.lower() in 'aeiou':
-            #print(f'{i} has vowel {letter}')
+            # print(f'{i} has vowel {letter}')
             break
-    #else:
-        #print(f'{i} has no vowel')
+    # else:
+    #     print(f'{i} has no vowel')
 
 
 #range()
 for num in range(1, 8, 2): #only stop argument is required
-    #print(num)
+    # print(num)
     pass
 n = list(range(40, 0, -10))
-#print(n)
+# print(n)
 
 
 #enumerate() & zip()
 enu_languages = ['French', 'Spanish', 'English', 'Hindi']
 enu_index = 0
-#for en in enu_languages:
-    #print(f'Index: {enu_index}, Language: {en}')
-    #enu_index +=1
+# for en in enu_languages:
+#     print(f'Index: {enu_index}, Language: {en}')
+#     enu_index +=1
 
-#print(list(enumerate(enu_languages)))
-#for index, language in enumerate(enu_languages): #we can give start argument of index
-    #print(f'{index} Index, Language {language}')
+# print(list(enumerate(enu_languages)))
+# for index, language in enumerate(enu_languages): #we can give start argument of index
+#     print(f'{index} Index, Language {language}')
 
 zip_developers = ['Naomi', 'Dario', 'Jessica', 'Tom']
 zip_ids = [1, 2, 3, 4]
-#print(list(zip(zip_developers, zip_ids)))
+# print(list(zip(zip_developers, zip_ids)))
 
-#for name, id in zip(zip_developers, zip_ids):
-    #print(f'Name: {name}, ID: {id}')
+# for name, id in zip(zip_developers, zip_ids):
+#     print(f'Name: {name}, ID: {id}')
 
 
 #List comprehension
@@ -160,12 +160,12 @@ even_nums = []
 for num in range(10):
     if num % 2 == 0:
         even_nums.append(num)
-#print(even_nums)
+# print(even_nums)
 ev_nms = [nm for nm in range(2, 21) if nm % 2 == 0]
-#print(ev_nms)
+# print(ev_nms)
 num_list = [1, 2, 3, 4, 5]
 num_result = [(n, 'even') if n % 2 == 0 else (n, 'odd') for n in num_list]
-#print(num_result)
+# print(num_result)
 
 
 #filter()
@@ -173,7 +173,7 @@ filter_words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
 def filered_func(word):
     return len(word) > 4
 f_words = list(filter(filered_func, filter_words)) #It accepts a function, an iterable for its arguments
-#print(f_words)
+# print(f_words)
 
 
 #map()
@@ -181,21 +181,21 @@ celcius = [0, 10, 20, 30, 40, 50]
 def cel_to_fa(temp):
     return (temp * 9/5) + 32
 fahrenheit = list(map(cel_to_fa, celcius))
-#print(fahrenheit)
+# print(fahrenheit)
 
 
 #sum()
 num_sum = [41, 19, 20, 5]
 normal_sum = sum(num_sum)
-#print(normal_sum)
+# print(normal_sum)
 tot_sum = sum(num_sum, 15) # will start with 15, + num_sum 
-#print(tot_sum)
+# print(tot_sum)
 
 
 #Lambda Functiom
 lam_num = [1, 2, 3, 4, 5, 6, 7]
 evn_num = list(filter(lambda x: x % 2 == 0, lam_num))
-#print(evn_num) 
+# print(evn_num) 
 
 
 #Dictionaries
@@ -206,14 +206,16 @@ pizza_dictionary = {
     'toppings': ['mozzarella', 'basil']
 }
 halim_dictionary = dict([('h_name','Rezauler Halim'), ('h_price',100), ('h_available', 'everyday')])
-#print(pizza_dictionary['name'])
-#pizza_dictionary['name'] = 'Margharita Pizza'
-#print(pizza_dictionary.values())
-#print(pizza_dictionary.keys())
-#print(pizza_dictionary.items())
-#halim_dictionary.pop('h_available')
-#halim_dictionary.update({'h_price':80, 'location':'Mohammadpur'})
-#halim_dictionary.clear()
+# print(pizza_dictionary['name'])
+# pizza_dictionary['name'] = 'Margharita Pizza'
+# print(pizza_dictionary.values())
+# print(pizza_dictionary.keys())
+# print(pizza_dictionary.items())
+# halim_dictionary.pop('h_available')
+# halim_dictionary.update({'h_price':80, 'location':'Mohammadpur'})
+# halim_dictionary.clear()
+# print(halim_dictionary.popitem())
+# print(halim_dictionary)
 
 
 #Dictionary Loop
@@ -223,45 +225,45 @@ loop_dictionary = {
     'Tablet' : 279,
     'Headphones' : 81
 }
-#for pro, price in loop_dictionary.items(): #or only loop_dictionary/.key()/.values()
-    #print(pro, price)
+# for pro, price in loop_dictionary.items(): #or only loop_dictionary/.key()/.values()
+#     print(pro, price)
 for prod, pris in loop_dictionary.items():
     loop_dictionary[prod] = round(pris * 0.8)
-#print(loop_dictionary)
+# print(loop_dictionary)
 
-#for index, product in enumerate(loop_dictionary.items(), 1): #1 is initial count
-    #print(index, product)
-#print('Laptop' in loop_dictionary)
+# for index, product in enumerate(loop_dictionary.items(), 1): #1 is initial count
+#     print(index, product)
+# print('Laptop' in loop_dictionary)
 
 
 #Set
 first_set = {1, 2, 3, 4, 5}
-#print(type(first_set))
+# print(type(first_set))
 set_func = set({'first', 'second', 3})
 first_set.add(6) #add takes 1 argument
 first_set.remove(3)
 first_set.discard(5)
-#first_set.clear()
-#print(first_set)
+# first_set.clear()
+# print(first_set)
 
 my_set = {1, 2, 3, 4, 5}
 your_set = {2, 3, 4, 6}
-#print(your_set.issubset(my_set)) #is all element of your_set are in my_set
-#print(my_set.issuperset(your_set)) #is my_set have all elements of your_set
-#print(my_set.isdisjoint(your_set)) #is they don't have common elements
+# print(your_set.issubset(my_set)) #is all element of your_set are in my_set
+# print(my_set.issuperset(your_set)) #is my_set have all elements of your_set
+# print(my_set.isdisjoint(your_set)) #is they don't have common elements
 
 union_set = my_set | your_set #addition
 intersection_set = my_set & your_set #common
 difference_set = my_set - your_set #subtraction
 symmetric_set = my_set ^ your_set #without common
-#print(union_set)
-#print(intersection_set)
-#print(difference_set)
-#print(symmetric_set)
+# print(union_set)
+# print(intersection_set)
+# print(difference_set)
+# print(symmetric_set)
 
 my_set -= your_set #also use |=, &=, ^= assignment operator
-#print(my_set)
-#print(2 in my_set)
+# print(my_set)
+# print(2 in my_set)
 
 
 #Modules Import -- Math

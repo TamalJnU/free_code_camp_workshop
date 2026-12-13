@@ -333,3 +333,109 @@ message_re = 'My phone number is 555 0123'
 # print(re.sub(r'\d', '*', message_re, count=5))
 # print(re.sub('cats', 'mouses', 'Cats and cats', flags=re.IGNORECASE))
 
+
+#pdb Module
+# import pdb
+def divide_pdb(a, b):
+    # pdb.set_trace()
+    return a / b
+# print(divide_pdb(52, 6))
+
+
+#IDE tools
+def divide_vs_code(a, b):
+    result_vs_code = a / b
+    return result_vs_code
+# print(divide_vs_code(25, 4))
+# print(divide_vs_code(71, 8))
+
+
+#Exception Handling
+# try:
+#     x = 10 / 2
+# except ZeroDivisionError:
+#     print('You can not divide by zero!')
+# else:
+#     print('Division successful!:', x)
+# finally:
+#     print('This block always execute!')
+
+# try:
+#     a_exception = int('abc')
+#     b_exception = 10 / a_exception
+# except ValueError as ve:
+#     print('That was not a valid number!!')
+#     print(f'Error occured! {ve}')
+# except ZeroDivisionError:
+#     print("Can't divide by zero!")
+
+# try:
+#     ex_num = 0
+#     ex_re = 10 / ex_num
+# except (ValueError, ZeroDivisionError) as e:
+#     print('Exception: ', e)
+
+
+#raise exception
+def ck_age(age):
+    if age < 0:
+        raise ValueError('Age cannot be negative')
+    return age
+
+try:
+    ck_age(-8)
+except ValueError as e:
+    pass
+    # print(f'Error: {e}')
+
+def process_data(data):
+    try:
+        result = int(data)
+        return result * 2
+    except ValueError:
+        # print('Invalid data received!')
+        raise
+
+try:
+    process_data('abc')
+except ValueError:
+    pass
+    # print('Handled at higher level')
+
+class InsufficientFundsError(Exception):
+    def __init__(self, balance, amount):
+        self.balance = balance
+        self.amount = amount
+        super().__init__(f'Insufficient funds: ${balance} available, ${amount} requested')
+
+def withdraw(balance, amount):
+    if amount > balance:
+        raise InsufficientFundsError(balance, amount)
+    return balance - amount
+
+try:
+    new_balance = withdraw(150, 180)
+except InsufficientFundsError as e:
+    pass
+    # print(f'Transaction failed: {e}')
+
+# def parse_config(filename):
+#     try:
+#         with open(filename, 'r') as file:
+#             data = file.read()
+#             return int(data)
+#     except FileNotFoundError:
+#         raise ValueError('Configuration file is missing') from None
+#     except ValueError as e:
+#         raise ValueError('Invalid configurtation format') from e
+# config = parse_config('config.txt')
+
+def calculate_square_root(number):
+    if number < 0:
+        raise ValueError('Cannot calculate square root for negative number')
+    return number ** 0.5
+try:
+    result_sr = calculate_square_root(-5)
+except ValueError as e:
+    pass
+    # print(f'Invalid input: {e}')

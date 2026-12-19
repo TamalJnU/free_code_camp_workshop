@@ -439,3 +439,48 @@ try:
 except ValueError as e:
     pass
     # print(f'Invalid input: {e}')
+
+
+#Class & Objects
+class Dog:
+
+    species = 'Bulldog' #class attribute
+
+    def __init__(self, name, age):
+        self.name = name #instance attribute
+        self.age = age
+
+    def bark(self):
+        print(f'{self.name.upper()} says ghew ghew!! I\'m {self.age} years old!')
+
+# print(Dog.species)
+
+dog_1 = Dog('Helen', 2)
+dog_2 = Dog('Anaita', 4)
+
+# dog_1.bark()
+# dog_2.bark()
+
+class Car:
+    def __init__(self, color, model):
+        self.color = color
+        self.model = model
+
+    def describe(self):
+        return f'This car is a {self.color} {self.model}'
+
+car1 = Car('red', 'Bugatti Chirron 900')
+car2 = Car('yellow', 'Lambourghini 502')
+
+car_1 = Car('black', 'Audi')
+car_2 = Car('blue', 'BMw')
+
+# print(car1.color)
+# print(car2.color)
+# print(car1.model)
+# print(car2.model)
+
+# print(car_1.describe())
+# print(car_2.describe())
+
+

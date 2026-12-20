@@ -484,3 +484,35 @@ car_2 = Car('blue', 'BMw')
 # print(car_2.describe())
 
 
+#Special Methods
+class Book:
+    def __init__(self, title, pages):
+        self.title = title
+        self.pages = pages
+
+    def __len__(self):
+        return self.pages
+
+    def __str__(self):
+        return f'"{self.title}" has {self.pages} pages.'
+
+    def __eq__(self, value):
+        return self.pages == value.pages
+
+book1 = Book('Harry Potter', 1580)
+book2 = Book('The Eight', 1580)
+
+# try:
+#     print(len(book1))
+# except TypeError:
+#     print('TypeError: Object of the book has no len()')
+# print(str(book1))
+# print(book1 == book2)
+
+# print(book1.__len__())
+# print(len(book2))
+# print(book2.__str__())
+# print(str(book1))
+# print(book1 == book2)
+# print(book1 is book2)
+

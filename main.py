@@ -516,3 +516,84 @@ book2 = Book('The Eight', 1580)
 # print(book1 == book2)
 # print(book1 is book2)
 
+
+#Object Attributes
+#getattr()
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+person = Person('John Doe', 28)
+
+# attr_name = input('Enter an attribute name to see: ')
+# print(getattr(person, attr_name, 'Attribute not found!'))
+
+# print(getattr(person, 'name'))
+# print(getattr(person, 'age'))
+# print(getattr(person, 'city', 'Milano'))
+
+for attr in dir(person):
+    if not attr.startswith('__') and not callable(getattr(person, attr)):
+        value = getattr(person, attr)
+
+
+#setattr()
+class Configur:
+    pass
+
+setting_data = {
+    'server_url': 'https://api.example.com',
+    'timeout_sec': 30,
+    'max_retries': 5
+}
+
+config = Configur()
+
+for attr_key, attr_val in setting_data.items():
+    setattr(config, attr_key, attr_val)
+
+# print(config.server_url)
+
+
+#hasattr()
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+prod_a = Product('T-shirt', 24)
+
+required_attributes = ['name', 'price', 'inventory_id']
+
+for attr in required_attributes:
+    if not hasattr(prod_a, attr):
+        pass
+        # print(f'Error: product is missing for required attribute: {attr}')
+    else:
+        pass
+        # print(f'{attr}: {getattr(prod_a, attr)}')
+
+
+#delattr()
+class UserSession:
+    def __init__(self, user_id, token):
+        self.user_id = user_id
+        self.auth_token = token #sensitive
+        self.temp_counter = 0 #temporary
+
+session = UserSession(101, '2fc75e1ngs')
+
+attributes_to_clean = ['auth_token', 'temp_counter']
+
+for attr in attributes_to_clean:
+    if hasattr(session, attr):
+        delattr(session, attr)
+#         print(f'Removed attribute: {attr}')
+# print('\nFinal attribute remaning:')
+
+for attr in dir(session):
+    if not attr.startswith('__') and not callable(getattr(session, attr)):
+        pass
+        # print(f' - {attr}: {getattr(session, attr)}')
+
